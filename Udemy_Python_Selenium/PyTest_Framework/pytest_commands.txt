@@ -1,0 +1,83 @@
+
+PyTest is a framework by which we can use certain features in automation.
+
+1) Fixtures
+2) Parallel testing
+3) Skip the tests
+4) Group tests
+5) Batch testing
+6) Parameterization
+7) Reports, etc...
+
+Pre-requisite: Install pytest package in pycharm
+Project-->Test suite--> Test cases--> Test steps
+Project--->Directory-->Modules(.py)-->Class-->Test Methods
+
+Naming Conversions:
+------------------
+1) File names should start with test_ or ending with _test, as in test_example.py or example_test.py
+2) Class name should start with “Test” as in TestExample
+3) Test method names should start with “test,” as in test_example()
+
+pytest -v -s day26-pytest\test_1.py
+
+Single module: pytest -v -s day26-pytest\modules\test_Login.py
+All the modules in a directory/package: pytest -v -s day26-pytest\modules
+Run Specific Test Method from a Module: pytest -v -s day26-pytest\modules\test_Login.py::TestLogin::test_LoginByEmail
+
+to see available markers type: pytest --markers
+to see available fixtures type: pytest --fixtures
+
+(shown according to specified file_or_dir or current dir if not specified;
+fixtures with leading '_' are only shown with the '-v' option
+
+
+Skip tests
+Ordering
+Dependant tests
+grouping
+parallel testing, etc...
+
+Skipping
+	@pytest.mark.skip
+
+Ordering
+
+	install pacakge :  pytest-ordering
+
+	1) pytest.ini file ---> contains customized markers
+	2) @pytest.mark.first	(or)
+	3) @pytest.mark.run(order=1)
+
+Dependant tests
+	@pytest.mark.dependency()
+
+Grouping
+	   @pytest.mark.sanity
+   	   @pytest.mark.regression
+
+pytest.ini file   ---> contains customized markers
+
+Command to execute group (marker): pytest -v -s -m "sanity" day27\test_Grouping.py
+
+Parallel execution:
+install package:  pip install pytest-xdist
+Command to execute: pytest -n=3 -v -s day27\test_Parallel.py
+
+
+parameterization
+what is the fixture method?
+
+1) how we can use fixture method in multiple test methods
+2) how fixture method returns the data
+3) how we use fixture data in test methods..
+4) passing browser name as arguments through command line
+
+
+ pytest -s -v .\day28\test_CommandLine.py --browser chrome
+ pytest -s -v .\day28\test_CommandLine.py --browser edge
+
+Generating HTML reports...
+pytest-html
+
+pytest -s -v --html=day28\report.html .\day28\test_CommandLine2.py --browser chrome

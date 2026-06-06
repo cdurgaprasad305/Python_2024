@@ -1,0 +1,9 @@
+https://stackoverflow.com/questions/2160810/mysql-whats-the-difference-between-float-and-double?newreg=639a4ff4085e4583aca87b937bfcf628
+
+https://dev.mysql.com/doc/refman/8.0/en/data-types.html
+
+https://learn.microsoft.com/en-us/sql/t-sql/data-types/data-types-transact-sql?view=sql-server-ver16
+
+https://www.postgresql.org/docs/current/datatype.html
+
+https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Data-Types.html#GUID-A3C0D836-BADB-44E5-A5D4-265BA5968483
